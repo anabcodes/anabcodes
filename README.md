@@ -1,59 +1,73 @@
-<h1 align="center">
-  Olá! Sou a Ana, bem-vindo(a) ao meu GitHub 💗
-</h1>
+<h1 align="center">Ana Braghim</h1>
+<p align="center"><b>QA · Analista de Testes</b><br>
+Qualidade do requisito à entrega: refinamento, planejamento, execução e automação de testes.</p>
 
-<div align="center">
- 
-  <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3djIybnRrb3M5ZXVneTQyczV1Ynd1b3U4djE1eXN0cmhvbnNpOGg3OCZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/wOVI5wW1cSzWfU0rLj/giphy.gif" alt="Coding GIF" width="180" style="border-radius:15px; box-shadow:0px 4px 15px rgba(0,0,0,0.1); margin-bottom:15px;" />
-</div>
+<p align="center">
+  <a href="https://anabcodes.github.io/portfolio-qa-anabraghim/"><img src="https://img.shields.io/badge/Portfólio-0B7A55?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/anabraghim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:anajuliabraghim@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
 
-<div align="center">
-  <a href="https://www.instagram.com/anajcodes/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=EC4899&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="https://www.youtube.com/@anabcodes" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=F472B6&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  </a>
-  <a href="mailto:contatoanabraghim@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=60A5FA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/anabraghim?originalSubdomain=br" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=3B82F6&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
+---
 
+## Sobre mim
 
-###
+Sou QA com base em engenharia de software. Antes de testar, já estive dos dois lados: **desenvolvi** front-end e back-end e **levantei requisitos** como analista e Scrum Master. Por isso entendo como o produto é construído e onde ele costuma falhar.
 
-<div align="center" style="margin-top:20px;">
-  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="60" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="60" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="60" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="60" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="60" alt="mysql logo"  />
-</div>
+- 🎯 Participo desde o **refinamento**: critérios de aceite, DoR e DoD, e riscos para o negócio.
+- 🧪 Planejo e executo testes **funcionais, exploratórios, de regressão, de API e de performance**.
+- 🤖 Automatizo o que se repete, com **Cypress** e pipelines no **GitHub Actions**.
+- 🐞 Reporto bugs com passo a passo, evidência, severidade e impacto, e acompanho até o reteste.
 
-###
+## Projetos em destaque
 
-<div align="center" style="margin-top:20px;">
-  <img src="https://streak-stats.demolab.com?user=anabraghim&locale=en&mode=daily&theme=default&hide_border=false&border_radius=10&background=FDF7FB&ring=F9A8D4&fire=60A5FA&currStreakLabel=F9A8D4&sideNums=60A5FA&currStreakNum=F28EB9" height="150" alt="streak graph"  />
-</div>
+| Projeto | O que eu fiz | Resultado |
+|---|---|---|
+| 🥤 [**Teste exploratório no site da Milky Moo**](https://github.com/anabcodes/teste-exploratorio-no-site-da-milky-moo) | Teste exploratório em 9 páginas (desktop e celular), bugs documentados com evidência e prioridade, casos de teste e automação de regressão com Cypress + GitHub Actions | **7 bugs** encontrados, sendo 1 de severidade alta · **6 testes automatizados** |
+| ⚡ [**Teste de performance com JMeter**](https://github.com/anabcodes/testes-performance) | Testes de carga, estresse e pico com metas definidas antes da execução, ambiente reproduzível em Docker e análise de gargalo | Limite de **800 usuários simultâneos** dentro das metas · gargalo identificado e correção que levou a capacidade a **1.500 usuários** |
 
-###
+➡️ Os detalhes de cada projeto, explicados passo a passo, estão no meu **[portfólio](https://anabcodes.github.io/portfolio-qa-anabraghim/)**.
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anabcodes/anabcodes/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/anabcodes/anabcodes/output/pacman-contribution-graph.svg" style="border-radius:10px; box-shadow:0px 4px 10px rgba(0,0,0,0.1);" />
-</picture>
+## Ferramentas
+
+**Testes e automação**
+![Cypress](https://img.shields.io/badge/Cypress-1B1E2E?style=flat-square&logo=cypress&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=flat-square&logo=cucumber&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**API, performance e qualidade**
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-F44B21?style=flat-square&logo=lighthouse&logoColor=white)
+![DevTools](https://img.shields.io/badge/DevTools-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+
+**Gestão, CI e nuvem**
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logoColor=white)
+
+**Metodologias:** Scrum · BDD/Gherkin · critérios de aceite · testes caixa-preta e caixa-branca · requisitos não funcionais
+
+## Experiência
+
+- **Desenvolvimento back-end · Bolsista** · AI/R Fellowship *(out/2026 – atual)*
+  Agente de IA na AWS (serverless, API Gateway, Lambda, Cognito, MCP), com testes unitários, de API e de integração usando Jest e Postman.
+- **Analista de Requisitos e Scrum Master · Bolsista** · Pantanal.dev, B3 e UFMS *(jan – jun/2026)*
+  Entrevistas com stakeholders, levantamento de requisitos, histórias de usuário e condução das cerimônias ágeis.
+- **Desenvolvimento front-end · Bolsista** · AI/R Fellowship *(jul – dez/2025)*
+  React e Next.js, com auditoria de performance e acessibilidade no Lighthouse e testes de componentes.
+- **Diretora de Gestão de Pessoas** · Mega Júnior, FACOM/UFMS *(fev/2024 – dez/2025)*
+
+## Formação e certificação
+
+- 🎓 **Sistemas de Informação**, UFMS, com conclusão prevista para 2027/1
+- ☁️ **AWS Certified Cloud Practitioner**
+
+---
+
+<p align="center">Disponível para vagas de <b>QA / Analista de Testes</b>, remoto ou híbrido. Vamos conversar? 💬</p>
